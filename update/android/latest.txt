@@ -1,0 +1,4 @@
+version=1.2
+notes=Mode multi plus réactif|Sauvegardes : copies, restitution, copie en masse|Copie automatique après chaque partie|Sauvegarde plus récente proposée au lancement|Sauvegardes de chaque émulateur : gérées ou non|Stockage : place prise et suppression|Menu SELECT et fiche du jeu revus|Jaquettes plus faciles à trouver|Nouveau thème de Noël, proposé le 1er décembre
+notes_en=More responsive Multiplayer mode|Saves: copies, restore, bulk backup|Automatic copy after each game|Newer save offered when launching|Saves of each emulator: managed or not|Storage: space used and deletion|Reworked SELECT menu and game info|Covers easier to find|New Christmas theme, offered on December 1st
+file=AreaPlay.apk|12050809|3119a2e8
