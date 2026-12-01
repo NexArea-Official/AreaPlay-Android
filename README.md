@@ -73,16 +73,7 @@ And with **Multiplayer mode**, a friend plays with you **on their own phone**: t
 
 Two players, two screens, one game. No split screen, no special version of the game.
 
-<table>
-  <tr>
-    <td><img src="docs/screenshots/13_multi_joueur1.png" alt="Player 1: the game runs here"></td>
-    <td><img src="docs/screenshots/14_multi_joueur2.png" alt="Player 2: same fight, on their own phone"></td>
-  </tr>
-  <tr>
-    <td align="center">Player 1: the game runs here</td>
-    <td align="center">Player 2: same fight, on their own phone</td>
-  </tr>
-</table>
+![Multiplayer mode: the same game on player 1's and player 2's phones](docs/screenshots/13_multi.png)
 
 - **The game runs on your phone** (any emulator: PS1, N64, GameCube, SNES…). Its picture and sound are copied to player 2's phone, live.
 - **Both controllers connect to your phone** (Bluetooth): the emulator sees two players, as on a real console.

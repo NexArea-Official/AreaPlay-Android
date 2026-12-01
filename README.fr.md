@@ -73,16 +73,7 @@ Et avec le **Mode multi**, un ami joue avec vous **sur son propre téléphone** 
 
 Deux joueurs, deux écrans, un seul jeu. Pas d'écran partagé, pas de version spéciale du jeu.
 
-<table>
-  <tr>
-    <td><img src="docs/screenshots/13_multi_joueur1.png" alt="Joueur 1 : le jeu tourne ici"></td>
-    <td><img src="docs/screenshots/14_multi_joueur2.png" alt="Joueur 2 : le même combat, sur son téléphone"></td>
-  </tr>
-  <tr>
-    <td align="center">Joueur 1 : le jeu tourne ici</td>
-    <td align="center">Joueur 2 : le même combat, sur son téléphone</td>
-  </tr>
-</table>
+![Mode multi : le même jeu sur le téléphone du joueur 1 et celui du joueur 2](docs/screenshots/13_multi.png)
 
 - **Le jeu tourne sur votre téléphone** (n'importe quel émulateur : PS1, N64, GameCube, Super Nintendo…). L'image et le son sont recopiés en direct sur le téléphone du joueur 2.
 - **Les deux manettes se connectent à votre téléphone** (Bluetooth) : l'émulateur voit deux joueurs, comme sur une vraie console.
