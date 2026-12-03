@@ -13,6 +13,7 @@
 
 <p align="center">
   <a href="../../releases/latest">⬇ Download</a> ·
+  <a href="https://youtu.be/Ywxwocod3X0">▶ Watch the trailer</a> ·
   <a href="README.fr.md">Version française</a>
 </p>
 
