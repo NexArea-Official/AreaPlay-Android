@@ -71,7 +71,7 @@ And with **Multiplayer mode**, a friend plays with you **on their own phone**: t
 
 ## Multiplayer mode
 
-Two players, two screens, one game. No split screen, no special version of the game.
+Two players, two screens, one game, with no special version of the game. Each phone shows the full game picture: in split-screen games, both players see the whole split screen.
 
 ![Multiplayer mode: the same game on player 1's and player 2's phones](docs/screenshots/13_multi.png)
 

@@ -71,7 +71,7 @@ Et avec le **Mode multi**, un ami joue avec vous **sur son propre téléphone** 
 
 ## Mode multi
 
-Deux joueurs, deux écrans, un seul jeu. Pas d'écran partagé, pas de version spéciale du jeu.
+Deux joueurs, deux écrans, un seul jeu, sans version spéciale du jeu. Chaque téléphone affiche l'image entière du jeu : dans les jeux en écran partagé, les deux joueurs voient tout l'écran partagé.
 
 ![Mode multi : le même jeu sur le téléphone du joueur 1 et celui du joueur 2](docs/screenshots/13_multi.png)
 
