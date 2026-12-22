@@ -13,6 +13,7 @@
 
 <p align="center">
   <a href="../../releases/latest">⬇ Télécharger</a> ·
+  <a href="https://youtu.be/Md9srT3uzi8">▶ Nouveautés 1.3 en vidéo</a> ·
   <a href="https://youtu.be/Ywxwocod3X0">▶ Voir la bande-annonce</a> ·
   <a href="README.md">English version</a>
 </p>
