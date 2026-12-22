@@ -1,4 +1,4 @@
-version=1.2
-notes=Mode multi plus réactif|Sauvegardes : copies, restitution, copie en masse|Copie automatique après chaque partie|Sauvegarde plus récente proposée au lancement|Sauvegardes de chaque émulateur : gérées ou non|Stockage : place prise et suppression|Menu SELECT et fiche du jeu revus|Jaquettes plus faciles à trouver|Nouveau thème de Noël, proposé le 1er décembre
-notes_en=More responsive Multiplayer mode|Saves: copies, restore, bulk backup|Automatic copy after each game|Newer save offered when launching|Saves of each emulator: managed or not|Storage: space used and deletion|Reworked SELECT menu and game info|Covers easier to find|New Christmas theme, offered on December 1st
-file=AreaPlay.apk|12050809|3119a2e8
+version=1.3
+notes=Vue Vitrine avec les images de SteamGridDB|Systèmes en carrousel, cadre des tuiles au choix|Mes stats, trophées et bilan de l'année|Transfert de jeux entre appareils Area Play|Mode multi et partage TV plus fluides|Partage TV : format de l'image par jeu|Espagnol, allemand, italien et portugais|Suppression d'un jeu depuis SELECT|Une icône pour chaque réglage
+notes_en=Showcase view with SteamGridDB images|Systems as a carousel, optional tile frame|My stats, trophies and year in review|Game transfer between Area Play devices|Smoother Multiplayer mode and TV sharing|TV sharing: picture format per game|Spanish, German, Italian and Portuguese|Delete a game from SELECT|One icon for each setting
+file=AreaPlay.apk|13884694|c0d6e3e7

@@ -8,7 +8,7 @@
 <p align="center">
   <a href="../../releases/latest"><img src="https://img.shields.io/github/v/release/NexArea-Official/AreaPlay-Android?label=download&color=3a8bff" alt="Latest release"></a>
   <img src="https://img.shields.io/badge/Android-8.0%2B-1d5fd0" alt="Android 8.0 or later">
-  <img src="https://img.shields.io/badge/languages-English%20%C2%B7%20Fran%C3%A7ais-5fe0ff" alt="English and French">
+  <img src="https://img.shields.io/badge/languages-6-5fe0ff" alt="English, French, Spanish, German, Italian, Portuguese">
 </p>
 
 <p align="center">
@@ -80,7 +80,7 @@ Two players, two screens, one game, with no special version of the game. Each ph
 - **Both controllers connect to your phone** (Bluetooth): the emulator sees two players, as on a real console.
 - **Player 2 only needs AreaLink**, a small app that Area Play hands over itself: player 2 scans a QR code, AreaLink downloads straight from your phone. No store, no account.
 - **Anywhere:** Area Play creates its own direct Wi-Fi network (5 GHz), so you can play in the car, on the train or at a friend's, with no router and no mobile data. At home, both phones can also use the same Wi-Fi.
-- **Reworked in 1.2:** lower delay, automatic choice of the best network, picture recovered at once after a hiccup.
+- **Reworked in 1.2 and 1.3:** lower delay, automatic choice of the best network, picture sent like game streaming apps do (no freeze when a packet is lost), optional 30 fps for player 2.
 - Open it from **Multiplayer** in the left menu: the window guides you step by step (join the network, install AreaLink, connect the controllers).
 
 **TV sharing** works the same way: install AreaLink on a Fire TV or Google TV and your phone's screen and sound go to the TV.
@@ -98,18 +98,22 @@ Two players, two screens, one game, with no special version of the game. Each ph
 - **Your own images** for any game, or sent from a PC with the Wi-Fi transfer.
 
 ### Browse your way
-- **Four views per menu:** carousel, grid, list and catalogue.
+- **Five views per menu:** carousel, grid, list, catalogue and **Showcase**, with banners, logos and covers from [SteamGridDB](https://www.steamgriddb.com) (free key of your own, *Settings ▸ Library ▸ SteamGridDB*).
+- **Choose a game's images** from SteamGridDB (SELECT ▸ *SteamGridDB images…*): cover, banner and logo side by side, in tabs.
+- **Systems as a carousel** (the console in large with its name and stats), tile frame optional.
 - **Game sheet** (Y), **instant search**, favourites, collections, recently played, sorting.
 - **Per-game options** (SELECT): favourite, collections, rename, cover, background, saves, hide.
 - Made for **controllers** (tested with a GameSir X5), touch works everywhere too.
 
 ### Make it yours
 - **Themes** (a Christmas theme is offered from 1 December), **accent colours**, **wallpapers**, a **dynamic background** from the selected game's art.
-- **English and French.**
+- **English, French, Spanish, German, Italian and Portuguese (Brazil)**, picked from the phone language.
 
 ### Handy tools
 - **Saves:** copies of your emulator saves, automatic copy after each game, one common folder (see below).
-- **Storage:** see the space taken by each game and delete it.
+- **Storage:** see the space taken by each game and delete it. A game can also be deleted from its SELECT menu.
+- **My stats:** play time, most played games and consoles, milestones, habits, 18 trophies, and a **year in review** to share.
+- **Game transfer** between Area Play devices on the same Wi-Fi (*Settings ▸ Network*, or the quick menu): both lists side by side, games sent with all their files.
 - **Quick menu** (hold START), **Wi-Fi transfer** from a PC or a phone, **updates from the app**, and *What's new* in *Settings ▸ System*.
 
 ## Install
@@ -171,6 +175,7 @@ Android keeps some emulators' saves private: *Settings ▸ Library ▸ Emulators
 - [Coil](https://github.com/coil-kt/coil) (Apache 2.0) for images, [ZXing](https://github.com/zxing/zxing) (Apache 2.0) for QR codes
 - Font: [Inter](https://rsms.me/inter/) by Rasmus Andersson (SIL Open Font License 1.1)
 - Covers: [libretro-thumbnails](https://github.com/libretro-thumbnails)
+- Showcase images: [SteamGridDB](https://www.steamgriddb.com) (with your own API key)
 
 Area Play is an unofficial fan project. Emulator and console names belong to their owners.
 

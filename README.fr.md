@@ -8,7 +8,7 @@
 <p align="center">
   <a href="../../releases/latest"><img src="https://img.shields.io/github/v/release/NexArea-Official/AreaPlay-Android?label=t%C3%A9l%C3%A9charger&color=3a8bff" alt="Dernière version"></a>
   <img src="https://img.shields.io/badge/Android-8.0%2B-1d5fd0" alt="Android 8.0 ou plus récent">
-  <img src="https://img.shields.io/badge/langues-Fran%C3%A7ais%20%C2%B7%20English-5fe0ff" alt="Français et anglais">
+  <img src="https://img.shields.io/badge/langues-6-5fe0ff" alt="Français, anglais, espagnol, allemand, italien, portugais">
 </p>
 
 <p align="center">
@@ -80,7 +80,7 @@ Deux joueurs, deux écrans, un seul jeu, sans version spéciale du jeu. Chaque t
 - **Les deux manettes se connectent à votre téléphone** (Bluetooth) : l'émulateur voit deux joueurs, comme sur une vraie console.
 - **Le joueur 2 n'a besoin que d'AreaLink**, une petite appli fournie par Area Play elle-même : il scanne un QR code et AreaLink se télécharge directement depuis votre téléphone. Pas de store, pas de compte.
 - **Partout :** Area Play crée son propre réseau Wi-Fi direct (5 GHz). Vous pouvez jouer en voiture, dans le train ou chez un ami, sans box ni 4G. À la maison, les deux téléphones peuvent aussi passer par le même Wi-Fi.
-- **Retravaillé en 1.2 :** moins de retard, choix automatique du meilleur réseau, image rétablie aussitôt après une coupure.
+- **Retravaillé en 1.2 et 1.3 :** moins de retard, choix automatique du meilleur réseau, image envoyée comme les applis de streaming de jeux (plus de blocage au moindre paquet perdu), 30 images par seconde au choix pour le joueur 2.
 - Ouvrez-le depuis **Multijoueur** dans le menu de gauche : la fenêtre vous guide pas à pas (rejoindre le réseau, installer AreaLink, connecter les manettes).
 
 Le **partage TV** fonctionne de la même façon : installez AreaLink sur une Fire TV ou une Google TV, et l'écran et le son du téléphone passent sur la télé.
@@ -98,18 +98,22 @@ Le **partage TV** fonctionne de la même façon : installez AreaLink sur une Fir
 - **Vos propres images** pour n'importe quel jeu, ou envoyées depuis un PC avec le transfert Wi-Fi.
 
 ### Naviguez à votre façon
-- **Quatre vues par menu :** carrousel, grille, liste et catalogue.
+- **Cinq vues par menu :** carrousel, grille, liste, catalogue et **Vitrine**, avec les bannières, logos et jaquettes de [SteamGridDB](https://www.steamgriddb.com) (clé gratuite à votre nom, *Réglages ▸ Bibliothèque ▸ SteamGridDB*).
+- **Choix des images d'un jeu** sur SteamGridDB (SELECT ▸ *Images SteamGridDB…*) : jaquette, bannière et logo côte à côte, par onglets.
+- **Systèmes en carrousel** (la console en grand avec son nom et ses stats), cadre des tuiles au choix.
 - **Fiche du jeu** (Y), **recherche instantanée**, favoris, collections, jeux récents, tri.
 - **Options par jeu** (SELECT) : favori, collections, renommer, jaquette, fond, sauvegardes, masquer.
 - Pensé pour la **manette** (testé avec une GameSir X5), le tactile marche partout aussi.
 
 ### À votre goût
 - **Thèmes** (un thème de Noël est proposé à partir du 1er décembre), **couleurs d'accent**, **fonds d'écran**, **fond dynamique** tiré de l'image du jeu sélectionné.
-- **Français et anglais.**
+- **Français, anglais, espagnol, allemand, italien et portugais (Brésil)**, choisis selon la langue du téléphone.
 
 ### Des outils pratiques
 - **Sauvegardes :** copies des sauvegardes de vos émulateurs, copie automatique après chaque partie, un dossier commun (voir plus bas).
-- **Stockage :** la place prise par chaque jeu, et sa suppression.
+- **Stockage :** la place prise par chaque jeu, et sa suppression. Un jeu se supprime aussi depuis son menu SELECT.
+- **Mes stats :** temps de jeu, jeux et consoles les plus joués, paliers, habitudes, 18 trophées, et un **bilan de l'année** à partager.
+- **Transfert de jeux** entre appareils Area Play sur le même Wi-Fi (*Réglages ▸ Réseau*, ou le menu rapide) : les deux listes côte à côte, jeux envoyés avec tous leurs fichiers.
 - **Menu rapide** (START maintenu), **transfert Wi-Fi** depuis un PC ou un téléphone, **mises à jour depuis l'appli**, et les *Nouveautés* dans *Réglages ▸ Système*.
 
 ## Installation
@@ -171,6 +175,7 @@ Android garde privées les sauvegardes de certains émulateurs : *Réglages ▸ 
 - [Coil](https://github.com/coil-kt/coil) (Apache 2.0) pour les images, [ZXing](https://github.com/zxing/zxing) (Apache 2.0) pour les QR codes
 - Police : [Inter](https://rsms.me/inter/) de Rasmus Andersson (SIL Open Font License 1.1)
 - Jaquettes : [libretro-thumbnails](https://github.com/libretro-thumbnails)
+- Images de la Vitrine : [SteamGridDB](https://www.steamgriddb.com) (avec votre propre clé)
 
 Area Play est un projet amateur non officiel. Les noms des émulateurs et des consoles appartiennent à leurs propriétaires.
 

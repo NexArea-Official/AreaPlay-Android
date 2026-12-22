@@ -2,6 +2,27 @@
 
 All notable changes to Area Play, Android Edition.
 
+## 1.3
+
+### Added
+- **Showcase view:** the selected game's banner in large with its logo, the covers in a row below, a tint taken from the banner and a slow zoom (both optional). Images come from [SteamGridDB](https://www.steamgriddb.com) with your own free API key (*Settings ▸ Library ▸ SteamGridDB*).
+- **SteamGridDB images…** in a game's SELECT menu: covers, banners and logos side by side in tabs, plus a *Game* tab when the name was not found.
+- **Systems as a carousel:** the console in large with its name and stats, the others faded. **Tile frame** optional.
+- **My stats** (left menu): play time, most played games and consoles, milestones, habits, forgotten games, 18 trophies in 5 families, and a **year in review** in full screen with an image to share, opened by itself from 20 December.
+- **Game transfer** between Area Play devices on the same Wi-Fi (*Settings ▸ Network*, or the quick menu): search, both lists side by side, "Already there", Replace / Skip, progress, runs in the background. Games stored in their own folder are sent whole, with the tracks of .cue / .gdi / .m3u.
+- **TV sharing: picture format per game** (phone screen, whole game, or balanced full screen), changed with up / down on the TV remote. The phone screen dims while the TV is the only receiver.
+- **Spanish, German, Italian and Portuguese (Brazil)**, picked from the phone language. These translations were made with the help of an AI: corrections are welcome in an [issue](../../issues).
+- **Delete a game** from its SELECT menu.
+
+### Improved
+- **Multiplayer mode and TV sharing:** picture sent over UDP like game streaming apps (no freeze when a packet is lost), 5 GHz forced for direct Wi-Fi, optional 30 fps for player 2, bitrate and losses shown, game sound on player 2's phone (on by default).
+- After an update made from the app, a notification "Area Play is up to date" opens it in one tap (Android does not allow reopening it directly).
+- *Settings ▸ Network* reorganised (state with Wi-Fi band or 4G / 5G, IP address, test, transfers; TV and Multiplayer in *Multiplayer*).
+- One icon for each setting.
+- Save status shown at once with the last known state.
+- Covers: damaged images in the cache are ignored and downloaded again.
+- About: SteamGridDB credit.
+
 ## 1.2
 
 ### Added
