@@ -70,6 +70,40 @@ And with **Multiplayer mode**, a friend plays with you **on their own phone**: t
   </tr>
 </table>
 
+<h3 align="center">New in 1.3</h3>
+<table>
+  <tr>
+    <td><img src="docs/screenshots/14_vitrine.png" alt="Showcase view"></td>
+    <td><img src="docs/screenshots/15_steamgriddb.png" alt="Your art from SteamGridDB"></td>
+    <td><img src="docs/screenshots/16_carrousel_systemes.png" alt="Systems carousel"></td>
+  </tr>
+  <tr>
+    <td align="center">Showcase view</td>
+    <td align="center">Your art from SteamGridDB</td>
+    <td align="center">Systems carousel</td>
+  </tr>
+  <tr>
+    <td><img src="docs/screenshots/17_mes_stats.png" alt="My stats"></td>
+    <td><img src="docs/screenshots/18_trophees.png" alt="Trophies"></td>
+    <td><img src="docs/screenshots/19_bilan.png" alt="Year in review"></td>
+  </tr>
+  <tr>
+    <td align="center">My stats</td>
+    <td align="center">Trophies</td>
+    <td align="center">Year in review</td>
+  </tr>
+  <tr>
+    <td><img src="docs/screenshots/20_transfert_jeux.png" alt="Game transfer"></td>
+    <td><img src="docs/screenshots/21_transfert_envoi.png" alt="Sending a game"></td>
+    <td><img src="docs/screenshots/22_langues.png" alt="6 languages"></td>
+  </tr>
+  <tr>
+    <td align="center">Game transfer</td>
+    <td align="center">Sending a game</td>
+    <td align="center">6 languages</td>
+  </tr>
+</table>
+
 ## Multiplayer mode
 
 Two players, two screens, one game, with no special version of the game. Each phone shows the full game picture: in split-screen games, both players see the whole split screen.

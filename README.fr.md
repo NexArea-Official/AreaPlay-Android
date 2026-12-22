@@ -70,6 +70,40 @@ Et avec le **Mode multi**, un ami joue avec vous **sur son propre téléphone** 
   </tr>
 </table>
 
+<h3 align="center">Nouveautés de la 1.3</h3>
+<table>
+  <tr>
+    <td><img src="docs/screenshots/14_vitrine.png" alt="Vue Vitrine"></td>
+    <td><img src="docs/screenshots/15_steamgriddb.png" alt="Vos images SteamGridDB"></td>
+    <td><img src="docs/screenshots/16_carrousel_systemes.png" alt="Carrousel des systèmes"></td>
+  </tr>
+  <tr>
+    <td align="center">Vue Vitrine</td>
+    <td align="center">Vos images SteamGridDB</td>
+    <td align="center">Carrousel des systèmes</td>
+  </tr>
+  <tr>
+    <td><img src="docs/screenshots/17_mes_stats.png" alt="Mes stats"></td>
+    <td><img src="docs/screenshots/18_trophees.png" alt="Trophées"></td>
+    <td><img src="docs/screenshots/19_bilan.png" alt="Bilan de l'année"></td>
+  </tr>
+  <tr>
+    <td align="center">Mes stats</td>
+    <td align="center">Trophées</td>
+    <td align="center">Bilan de l'année</td>
+  </tr>
+  <tr>
+    <td><img src="docs/screenshots/20_transfert_jeux.png" alt="Transfert de jeux"></td>
+    <td><img src="docs/screenshots/21_transfert_envoi.png" alt="Envoi d'un jeu"></td>
+    <td><img src="docs/screenshots/22_langues.png" alt="6 langues"></td>
+  </tr>
+  <tr>
+    <td align="center">Transfert de jeux</td>
+    <td align="center">Envoi d'un jeu</td>
+    <td align="center">6 langues</td>
+  </tr>
+</table>
+
 ## Mode multi
 
 Deux joueurs, deux écrans, un seul jeu, sans version spéciale du jeu. Chaque téléphone affiche l'image entière du jeu : dans les jeux en écran partagé, les deux joueurs voient tout l'écran partagé.
