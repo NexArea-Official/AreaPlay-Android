@@ -2,6 +2,14 @@
 
 All notable changes to Area Play, Android Edition.
 
+## 1.3.1
+
+### Added
+- **New Year theme**, offered from 31 December to 3 January (and again every year): city fireworks wallpaper, champagne and party poppers, gold accent.
+
+### Improved
+- **Holiday themes keep their own wallpaper** (Christmas, New Year): choosing the theme sets it, leaving the theme puts your wallpaper back. They stay available all year in *Settings ▸ Theme*.
+
 ## 1.3
 
 ### Added

@@ -141,7 +141,7 @@ Le **partage TV** fonctionne de la même façon : installez AreaLink sur une Fir
 - Pensé pour la **manette** (testé avec une GameSir X5), le tactile marche partout aussi.
 
 ### À votre goût
-- **Thèmes** (un thème de Noël est proposé à partir du 1er décembre), **couleurs d'accent**, **fonds d'écran**, **fond dynamique** tiré de l'image du jeu sélectionné.
+- **Thèmes** (les thèmes de Noël et du Nouvel An sont proposés à leurs dates), **couleurs d'accent**, **fonds d'écran**, **fond dynamique** tiré de l'image du jeu sélectionné.
 - **Français, anglais, espagnol, allemand, italien et portugais (Brésil)**, choisis selon la langue du téléphone.
 
 ### Des outils pratiques

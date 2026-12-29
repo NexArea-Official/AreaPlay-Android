@@ -141,7 +141,7 @@ Two players, two screens, one game, with no special version of the game. Each ph
 - Made for **controllers** (tested with a GameSir X5), touch works everywhere too.
 
 ### Make it yours
-- **Themes** (a Christmas theme is offered from 1 December), **accent colours**, **wallpapers**, a **dynamic background** from the selected game's art.
+- **Themes** (Christmas and New Year themes are offered at their dates), **accent colours**, **wallpapers**, a **dynamic background** from the selected game's art.
 - **English, French, Spanish, German, Italian and Portuguese (Brazil)**, picked from the phone language.
 
 ### Handy tools
